@@ -11,6 +11,20 @@ Windows 작업표시줄 위에 AI 서비스 사용량과 PC 상태를 항상 띄
 
 [모든 버전 보기](https://github.com/Ch-Jiho/AIUsageWidget/releases)
 
+![작업표시줄 위의 위젯 (어두운 작업표시줄)](images/widget-dark.png)
+
+<sub>위 화면은 예시 데이터예요. 밝은 작업표시줄에서는 글자가 어둡게 바뀌어요.</sub>
+
+![작업표시줄 위의 위젯 (밝은 작업표시줄)](images/widget-light.png)
+
+<table>
+  <tr>
+    <td align="center"><img src="images/settings-accounts.png" width="300" alt="설정 - 계정 탭 (다크 모드)"><br><sub>계정 탭 (다크 모드)</sub></td>
+    <td align="center"><img src="images/settings-design.png" width="300" alt="설정 - 디자인 탭 (기본)"><br><sub>디자인 탭 (기본)</sub></td>
+    <td align="center"><img src="images/add-account.png" width="270" alt="계정 추가"><br><sub>계정 추가</sub></td>
+  </tr>
+</table>
+
 ---
 
 ## 목차
@@ -117,6 +131,20 @@ Mouse clicks pass straight through it, like wallpaper, so the buttons and window
 ### [⬇ Download the latest version (AIUsageWidget.exe)](https://github.com/Ch-Jiho/AIUsageWidget/releases/latest/download/AIUsageWidget.exe)
 
 [All releases](https://github.com/Ch-Jiho/AIUsageWidget/releases)
+
+![The widget on a dark taskbar](images/widget-dark.png)
+
+<sub>Sample data. On a light taskbar the text turns dark.</sub>
+
+![The widget on a light taskbar](images/widget-light.png)
+
+<table>
+  <tr>
+    <td align="center"><img src="images/settings-accounts.png" width="300" alt="Settings - Accounts tab (dark)"><br><sub>Accounts tab (dark)</sub></td>
+    <td align="center"><img src="images/settings-design.png" width="300" alt="Settings - Design tab (light)"><br><sub>Design tab (light)</sub></td>
+    <td align="center"><img src="images/add-account.png" width="270" alt="Add account"><br><sub>Add account</sub></td>
+  </tr>
+</table>
 
 ---
 
